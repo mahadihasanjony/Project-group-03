@@ -22,7 +22,7 @@ Language Switching---
 
 
 
-Doctor \& Staff account management 
+Doctor \& Staff account management
 
 
 
@@ -30,5 +30,9 @@ Doctor \& Staff account management
 
 
 
+System settings \& configuration
 
+
+
+. As an Administrator, I want to configure system-wide settings and access controls, so that the clinic's policies and system features can be managed.
 
