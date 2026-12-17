@@ -12,5 +12,15 @@ Invoice----
 
 Prescription---
 
-As a Patient, I want to download my prescription, so that I can keep it for my own records.
+.As a Patient, I want to download my prescription, so that I can keep it for my own records.
+
+
+
+Language Switching---
+
+.As a Patient, I want to switch between Bangla and English text, so that I can use whichever language I am more comfortable with.
+
+
+
+
 
