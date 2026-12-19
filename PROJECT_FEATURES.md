@@ -1,5 +1,9 @@
 feature/user-login-authentication/jony
 # Implemented Features
+feature/appointment-booking-management/jony
+## Appointment Booking & Management
+As a Patient or Receptionist, I want to book, reschedule, cancel, and manage appointments, so that doctor visits can be organized efficiently.
+
 feature/digital-token-live-queue/jony
 ## Digital Token & Live Queue Management
 As a Patient, Receptionist, or Doctor, I want the system to manage digital tokens and the live queue, so that patient waiting and clinic workflow can be organized.
@@ -52,6 +56,7 @@ System settings \& configuration
 
 . As an Administrator, I want to configure system-wide settings and access controls, so that the clinic's policies and system features can be managed.
 
+dev
 dev
 dev
 dev
