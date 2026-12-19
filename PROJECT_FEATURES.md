@@ -1,3 +1,8 @@
+feature/user-login-authentication/jony
+# Implemented Features
+## User Login & Authentication
+As a Patient, Receptionist, Doctor, or Administrator, I want to log in securely to the system, so that I can access the features and information authorized for my role.
+
 Implemented Features
 
 
@@ -36,3 +41,4 @@ System settings \& configuration
 
 . As an Administrator, I want to configure system-wide settings and access controls, so that the clinic's policies and system features can be managed.
 
+dev
