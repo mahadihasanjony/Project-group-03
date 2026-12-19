@@ -1,5 +1,9 @@
 feature/user-login-authentication/jony
 # Implemented Features
+feature/digital-token-live-queue/jony
+## Digital Token & Live Queue Management
+As a Patient, Receptionist, or Doctor, I want the system to manage digital tokens and the live queue, so that patient waiting and clinic workflow can be organized.
+
 feature/doctor-directory-specialty-search/jony
 ## Doctor Directory & Specialty Search
 As a Patient, I want to browse available doctors and their specialties, so that I can choose the appropriate doctor for my visit.
@@ -48,6 +52,7 @@ System settings \& configuration
 
 . As an Administrator, I want to configure system-wide settings and access controls, so that the clinic's policies and system features can be managed.
 
+dev
 dev
 dev
 dev
