@@ -97,3 +97,7 @@ As a patient ,i want to use bangla voice assistance, so that i can understand pr
 
 feature/Appointment-reminders/pabel    
 As a patient,i want to receive bangla voice or text reminders about my appointment,so that i do not forget my visit.
+
+
+feature/Online-invoice-payment/pabel     
+As a patient, i want to pay my invoice online,so that i do not have to handle cash at the hospital.
