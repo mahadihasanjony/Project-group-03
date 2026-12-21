@@ -85,3 +85,7 @@ As a Doctor or Patient, I want to view previous prescriptions, medication names,
 
 feature/Appointment-Completion-&-Cancellation
 As a Doctor, I want to make appointments as completed or cancelled,so that the schedule and queue reflect the actual status of patient visits.
+
+
+feature/Doctor-availability-consultation-slots
+As a doctor, i want to set my available consultation slots,so that patient can only book appointment when i am free. 
