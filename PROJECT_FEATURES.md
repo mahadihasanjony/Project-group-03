@@ -88,4 +88,8 @@ As a Doctor, I want to make appointments as completed or cancelled,so that the s
 
 
 feature/Doctor-availability-consultation-slots
-As a doctor, i want to set my available consultation slots,so that patient can only book appointment when i am free. 
+As a doctor, i want to set my available consultation slots,so that patient can only book appointment when i am free.
+
+
+feature/Bangla-voice-assistance/pabel
+As a patient ,i want to use bangla voice assistance, so that i can understand prescription and navigate the system without reading everything.
