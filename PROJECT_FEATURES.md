@@ -93,3 +93,7 @@ As a doctor, i want to set my available consultation slots,so that patient can o
 
 feature/Bangla-voice-assistance/pabel
 As a patient ,i want to use bangla voice assistance, so that i can understand prescription and navigate the system without reading everything.
+
+
+feature/Appointment-reminders/pabel    
+As a patient,i want to receive bangla voice or text reminders about my appointment,so that i do not forget my visit.
