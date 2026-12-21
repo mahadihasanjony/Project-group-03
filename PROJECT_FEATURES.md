@@ -82,3 +82,6 @@ feature/previous-prescription-history/rasel
 Previous Prescription History
 As a Doctor or Patient, I want to view previous prescriptions, medication names, and prescription dates, so that I can review past treatments and avoid possible duplicate prescriptions.
 
+
+feature/Appointment-Completion-&-Cancellation
+As a Doctor, I want to make appointments as completed or cancelled,so that the schedule and queue reflect the actual status of patient visits.
