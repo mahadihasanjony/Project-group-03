@@ -63,15 +63,15 @@ dev
 dev
 
 feature/appointment-status-management/rasel
-Appointment Status Management
+## Appointment Status Management:
 As a Patient or Receptionist, I want to view appointment statuses such as Confirmed, Pending, Completed, and Cancelled, so that I can track and manage appointment progress efficiently.
 
 feature/patient-medical-history/rasel
-Patient Medical History
+## Patient Medical History:
 As a Doctor, I want to view patient medical history, including blood pressure, pulse rate, temperature, allergies, and previous visits, so that I can understand the patient's health condition before providing treatment.
 
 feature/doctor-daily-schedule/rasel
-Doctor Daily Schedule
+## Doctor Daily Schedule:
 As a Doctor, I want to view my daily schedule, patient list, and consultation status, so that I can organize appointments and manage my time efficiently.
 
 feature/diagnosis-prescription-management/rasel
