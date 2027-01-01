@@ -71,7 +71,7 @@ feature/patient-medical-history/rasel
 As a Doctor, I want to view patient medical history, including blood pressure, pulse rate, temperature, allergies, and previous visits, so that I can understand the patient's health condition before providing treatment.
 
 feature/doctor-daily-schedule/rasel
-Doctor Daily Schedule
+##Doctor Daily Schedule:
 As a Doctor, I want to view my daily schedule, patient list, and consultation status, so that I can organize appointments and manage my time efficiently.
 
 feature/diagnosis-prescription-management/rasel
